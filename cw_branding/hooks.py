@@ -241,4 +241,6 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
+website_context = {
+   "splash_image": "/assets/cw_erp_washing/images/splash_logo.png",
+}
