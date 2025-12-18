@@ -196,7 +196,7 @@ app_license = "mit"
 
 # Request Events
 # ----------------
-# before_request = ["cw_branding.utils.before_request"]
+# before_request = ["cw_branding.overrides.apps_permission.block_apps_page"]
 # after_request = ["cw_branding.utils.after_request"]
 
 # Job Events
@@ -242,5 +242,9 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 website_context = {
-   "splash_image": "/assets/cw_erp_washing/images/splash_logo.png",
+   "splash_image": "/assets/cw_branding/images/splash_logo.png",
+    "favicon": "/assets/cw_branding/images/favicon.ico",
 }
+app_include_js = [
+    "/assets/cw_branding/js/help_override.js"
+]
