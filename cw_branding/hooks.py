@@ -242,8 +242,7 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 website_context = {
-   "splash_image": "/assets/cw_branding/images/splash_logo.png",
-    "favicon": "/assets/cw_branding/images/favicon.ico",
+   "splash_image": "/assets/cw_branding/images/splash_logo.png"
 }
 app_include_js = [
     "/assets/cw_branding/js/help_override.js"
